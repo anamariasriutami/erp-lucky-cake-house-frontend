@@ -1,0 +1,16 @@
+# Folder hasil "npm install" (besar, bisa dibuat ulang)
+node_modules
+
+# Folder hasil "npm run build"
+dist
+
+# Pengaturan lokal. Yang di-commit hanya .env.example
+.env
+.env.local
+
+# File sementara TypeScript dan editor
+*.tsbuildinfo
+.vscode
+.idea
+.DS_Store
+Thumbs.db
